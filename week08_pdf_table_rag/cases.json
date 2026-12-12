@@ -1,0 +1,190 @@
+{
+  "documents": [
+    {
+      "stem": "01_resnet_cvpr2016",
+      "sha256": "51b5de45eb0b558b19c3affe49503cff50cb170a32de602983d6e2ec286942a7",
+      "pages": 9,
+      "url": "https://openaccess.thecvf.com/content_cvpr_2016/papers/He_Deep_Residual_Learning_CVPR_2016_paper.pdf"
+    },
+    {
+      "stem": "02_omnidocbench_cvpr2025",
+      "sha256": "e61ec797d9b2544a34daad24c7f9eb58649f5d5d8d2f535ad159a5c5dd5b890d",
+      "pages": 11,
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ouyang_OmniDocBench_Benchmarking_Diverse_PDF_Document_Parsing_with_Comprehensive_Annotations_CVPR_2025_paper.pdf"
+    },
+    {
+      "stem": "03_cninfo_2025q3_300150",
+      "sha256": "2847cd470e216987426ce08f4940a1bb14a1203422b7ed27bffb484cb180236c",
+      "pages": 11,
+      "url": "https://static.cninfo.com.cn/finalpage/2025-10-24/1224727113.PDF"
+    }
+  ],
+  "questions": [
+    {
+      "id": "R02",
+      "document": "01_resnet_cvpr2016",
+      "pages": [
+        5
+      ],
+      "source": "Table 1 Architectures for ImageNet",
+      "question": "ResNet Table 1 中，18-layer 的 conv1 卷积核、输出通道和步幅是什么？",
+      "row": "conv1",
+      "column": [
+        "18-layer"
+      ],
+      "value": "7×7, 64, stride 2"
+    },
+    {
+      "id": "R03",
+      "document": "01_resnet_cvpr2016",
+      "pages": [
+        5
+      ],
+      "source": "Table 1 Architectures for ImageNet",
+      "question": "ResNet Table 1 中，conv3_x 的 output size 是多少？",
+      "row": "conv3_x",
+      "column": [
+        "output size"
+      ],
+      "value": "28×28"
+    },
+    {
+      "id": "R04",
+      "document": "01_resnet_cvpr2016",
+      "pages": [
+        5
+      ],
+      "source": "Table 1 Architectures for ImageNet",
+      "question": "ResNet Table 1 中，101-layer 的 FLOPs 是多少？",
+      "row": "FLOPs",
+      "column": [
+        "101-layer"
+      ],
+      "value": "7.6×10^9"
+    },
+    {
+      "id": "O01",
+      "document": "02_omnidocbench_cvpr2025",
+      "pages": [
+        6
+      ],
+      "source": "Table 2 Comprehensive evaluation",
+      "question": "OmniDocBench Table 2 中，MinerU 的 Table TEDS 在 ZH 列是多少？",
+      "row": "MinerU",
+      "column": [
+        "Table TEDS",
+        "ZH"
+      ],
+      "value": "62.1"
+    },
+    {
+      "id": "O02",
+      "document": "02_omnidocbench_cvpr2025",
+      "pages": [
+        6
+      ],
+      "source": "Table 2 Comprehensive evaluation",
+      "question": "OmniDocBench Table 2 中，Marker 的 Reading Order Edit 在 EN 列是多少？",
+      "row": "Marker",
+      "column": [
+        "Read Order Edit",
+        "EN"
+      ],
+      "value": "0.114"
+    },
+    {
+      "id": "O03",
+      "document": "02_omnidocbench_cvpr2025",
+      "pages": [
+        7
+      ],
+      "source": "Table 7 Component-level Table Recognition",
+      "question": "OmniDocBench Table 7 中，RapidTable 在 Language → Mixed 列的分数是多少？",
+      "row": "RapidTable",
+      "column": [
+        "Language",
+        "Mixed"
+      ],
+      "value": "91.2"
+    },
+    {
+      "id": "O04",
+      "document": "02_omnidocbench_cvpr2025",
+      "pages": [
+        7
+      ],
+      "source": "Table 7 Component-level Table Recognition",
+      "question": "OmniDocBench Table 7 中，StructEqTable 在 Special Situation → Merge Cell (+/-) 的成对分数是什么？",
+      "row": "StructEqTable",
+      "column": [
+        "Special Situation",
+        "Merge Cell (+/-)"
+      ],
+      "value": "64.5/81.0"
+    },
+    {
+      "id": "F01",
+      "document": "03_cninfo_2025q3_300150",
+      "pages": [
+        8,
+        9
+      ],
+      "source": "合并年初到报告期末利润表（金额在第 9 页；元）",
+      "question": "世纪瑞尔合并年初到报告期末利润表续页，五、净利润的本期发生额是多少元？",
+      "row": "净利润",
+      "column": [
+        "本期发生额"
+      ],
+      "value": "40,051,497.72",
+      "unit": "元"
+    },
+    {
+      "id": "F02",
+      "document": "03_cninfo_2025q3_300150",
+      "pages": [
+        8,
+        9
+      ],
+      "source": "合并年初到报告期末利润表（金额在第 9 页；元）",
+      "question": "世纪瑞尔合并年初到报告期末利润表续页，归属于母公司股东的净利润的上期发生额是多少元？",
+      "row": "归属于母公司股东的净利润",
+      "column": [
+        "上期发生额"
+      ],
+      "value": "32,728,155.52",
+      "unit": "元"
+    },
+    {
+      "id": "F03",
+      "document": "03_cninfo_2025q3_300150",
+      "pages": [
+        9,
+        10
+      ],
+      "source": "合并年初到报告期末现金流量表（金额在第 10 页；元）",
+      "question": "世纪瑞尔合并年初到报告期末现金流量表续页，收到其他与经营活动有关的现金的上期发生额是多少元？",
+      "row": "收到其他与经营活动有关的现金",
+      "column": [
+        "上期发生额"
+      ],
+      "value": "39,112,100.87",
+      "unit": "元"
+    },
+    {
+      "id": "F04",
+      "document": "03_cninfo_2025q3_300150",
+      "pages": [
+        9,
+        10
+      ],
+      "source": "合并年初到报告期末现金流量表（金额在第 10 页；元）",
+      "question": "世纪瑞尔合并年初到报告期末现金流量表续页，经营活动产生的现金流量净额的本期发生额是多少元？",
+      "row": "经营活动产生的现金流量净额",
+      "column": [
+        "本期发生额"
+      ],
+      "value": "-25,521,380.34",
+      "unit": "元"
+    }
+  ]
+}
